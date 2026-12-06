@@ -1,0 +1,227 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Amiri", "Vazirmatn", serif;
+  --font-sans: "Vazirmatn", system-ui, -apple-system, sans-serif;
+  --font-editorial: "Cormorant Garamond", "Amiri", serif;
+
+  --color-obsidian: #080706;
+  --color-obsidian-soft: #12100d;
+  --color-ivory: #faf6ee;
+  --color-alabaster: #f3ece0;
+  --color-ink: #1c1712;
+  --color-ink-muted: #5c5144;
+  --color-gold-champagne: #c8a24a;
+  --color-gold-deep: #9b7424;
+  --color-gold-light: #f3e5ab;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+    font-family: var(--font-sans);
+  }
+}
+
+/* 3D Engraved Champagne Gold Typography */
+.gold-text-3d {
+  background: linear-gradient(
+    135deg,
+    #8f671c 0%,
+    #d4af37 28%,
+    #f6e7b4 50%,
+    #c89d3c 72%,
+    #7f5915 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 1px rgba(28, 23, 18, 0.16))
+    drop-shadow(0 8px 18px rgba(184, 138, 54, 0.2));
+}
+
+.gold-text-3d-dark {
+  background: linear-gradient(
+    135deg,
+    #b68c32 0%,
+    #f3e5ab 35%,
+    #fff4d2 52%,
+    #d4af37 74%,
+    #9b711f 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.7))
+    drop-shadow(0 0 24px rgba(212, 175, 55, 0.28));
+}
+
+.gold-foil-button {
+  background: linear-gradient(
+    135deg,
+    #a37a27 0%,
+    #d8b458 45%,
+    #edd68c 55%,
+    #b58b32 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 250, 224, 0.65),
+    inset 0 -1px 0 rgba(102, 71, 16, 0.45),
+    0 12px 28px -8px rgba(184, 138, 54, 0.45);
+}
+
+.gold-foil-button:hover {
+  filter: brightness(1.06);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 250, 224, 0.8),
+    inset 0 -1px 0 rgba(102, 71, 16, 0.45),
+    0 16px 34px -8px rgba(212, 175, 55, 0.58);
+}
+
+/* Pearl Embossed Envelope Button */
+.embossed-button {
+  background: linear-gradient(180deg, rgba(255, 253, 249, 0.94) 0%, rgba(243, 234, 218, 0.92) 100%);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(184, 152, 94, 0.45);
+  box-shadow:
+    0 8px 24px rgba(112, 86, 44, 0.16),
+    inset 0 1px 1px rgba(255, 255, 255, 0.95),
+    inset 0 -2px 5px rgba(168, 140, 92, 0.14);
+}
+
+.embossed-button:hover {
+  background: linear-gradient(180deg, #ffffff 0%, #f7f0e2 100%);
+  border-color: rgba(184, 138, 54, 0.65);
+  box-shadow:
+    0 12px 28px rgba(184, 138, 54, 0.28),
+    inset 0 1px 1px rgba(255, 255, 255, 1);
+}
+
+/* Ivory Glassmorphism Surface */
+.ivory-glass {
+  background: rgba(255, 252, 245, 0.84);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(184, 138, 54, 0.26);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 18px 46px -24px rgba(128, 96, 36, 0.22);
+}
+
+/* Luxury VIP Double-Hairline Champagne Gold Suite */
+.vip-gold-frame {
+  background: linear-gradient(
+    165deg,
+    rgba(255, 253, 249, 0.92) 0%,
+    rgba(250, 243, 232, 0.86) 55%,
+    rgba(246, 234, 218, 0.88) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(200, 162, 74, 0.36);
+  box-shadow:
+    inset 0 0 0 6px rgba(255, 252, 246, 0.45),
+    inset 0 0 0 7px rgba(200, 162, 74, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 28px 64px -26px rgba(128, 92, 34, 0.28);
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(1.2deg);
+  }
+}
+
+@keyframes ringShimmer {
+  0%,
+  100% {
+    opacity: 0.78;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+}
+
+@keyframes petalFall {
+  0% {
+    transform: translateY(-10vh) translateX(0px) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(105vh) translateX(35px) rotate(220deg);
+    opacity: 0;
+  }
+}
+
+@keyframes lightSweep {
+  0% {
+    transform: translateX(120%) rotate(-25deg);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.7;
+  }
+  70% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateX(-140%) rotate(-25deg);
+    opacity: 0;
+  }
+}
+
+@keyframes sparkleTwinkle {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.75) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.18) rotate(25deg);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.animate-ring-shimmer {
+  animation: ringShimmer 4.5s ease-in-out infinite;
+}
+
+.animate-petal-fall {
+  animation: petalFall linear infinite;
+}
+
+.animate-light-sweep {
+  animation: lightSweep 3.8s ease-in-out infinite;
+}
+
+.animate-sparkle-twinkle {
+  animation: sparkleTwinkle 3.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-ring-shimmer,
+  .animate-petal-fall,
+  .animate-light-sweep,
+  .animate-sparkle-twinkle {
+    animation: none;
+  }
+}

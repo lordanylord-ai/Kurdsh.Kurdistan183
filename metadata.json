@@ -1,0 +1,6 @@
+{
+  "name": "أحمد & سارة | Wedding Invitation",
+  "description": "بانگهێشتنامەی هاوسەرگیری ئەحمەد و ساڕە – 12/11/2026 – هۆڵی هەستی، سۆران",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
